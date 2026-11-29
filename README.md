@@ -39,7 +39,7 @@ late fee for a bill they simply forgot.
 
 ## Live link
 
-Live link coming soon.
+Live web app: https://billbeacon.vercel.app
 
 ## Figma
 
